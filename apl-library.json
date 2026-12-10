@@ -3,7 +3,7 @@
  "package": "Pyro5",
  "version": "1.0.0",
  "title": "مكتبة pyro5 للغة APL",
- "description": "مكتبة Pyro5 للغة APL. كلمات عربية للغة APL تلف حزمة Pyro5.",
+ "description": "تواصل الكائنات عن بعد بأسماء عربية: العملاء والأسماء والبروتوكول.",
  "entry": "pyro5_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
